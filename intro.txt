@@ -1,3 +1,7 @@
 hi im pruthvi
 skills py java sql
+<<<<<<< HEAD
 update info
+=======
+diff update
+>>>>>>> skills
